@@ -76,6 +76,7 @@ AI enabled me to generate the code necessary to get the POC working in a timefra
 
 ## D. HubSpot Data Architecture
 Entity Relationship Diagram (ERD)
+![ERD](https://raw.githubusercontent.com/sean-merrigan/hs-solution-architect-tech-assignment/refs/heads/main/hs-solution-architect-tech-assignment-upload/Solutions%20Architect%20ERD.png)
 
 ### Contact
 * Default HubSpot Object Type
